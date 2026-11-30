@@ -7,7 +7,7 @@
         <link>https://www.thisamericanlife.org</link>
         <description>Unofficial RSS feed for the "This American Life" podcast. Episodes 1 through current. Updated late Sunday night Eastern / early Monday morning UTC. Visit https://www.thisamericanlife.org for more information about the podcast.
 
-Feed URL: tal.ankar.io. Feed last refreshed 2026-11-23 16:47:17. Known missing episodes: .
+Feed URL: tal.ankar.io. Feed last refreshed 2026-11-30 17:44:21. Known missing episodes: .
         </description>
         <image>
             <url>https://dcadata.github.io/this-american-life-archive/templates/tal_official_image.png</url>
@@ -85,7 +85,7 @@ She revisits that argument, and that choice, in a series of conversations with p
         <item>
             <title>894: I Couldn't Help but Notice</title>
             <link>https://www.thisamericanlife.org/894/i-couldnt-help-but-notice</link>
-            <enclosure url="https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/0e3cd2c7-87b9-4122-a3fd-38d95bfda0e9/audio/128/default.mp3" length="5000" type="audio/mpeg"/>
+            <enclosure url="https://www.thisamericanlife.org/sites/default/files/audio/upload/archive/894.mp3" length="5000" type="audio/mpeg"/>
             <description>People dealing with new, glaring, massive changes happening right where they live.</description>
             <pubDate>Fri, 31 Jul 2026 18:00:00 -0400</pubDate>
             <guid isPermaLink="false">894: I Couldn't Help but Notice at https://www.thisamericanlife.org</guid>
@@ -3410,8 +3410,8 @@ An updated version of an episode originally broadcast back in 1997.</description
         <item>
             <title>479: Little War on the Prairie</title>
             <link>https://www.thisamericanlife.org/479/little-war-on-the-prairie</link>
-            <enclosure url="https://www.thisamericanlife.org/sites/default/files/audio/479/yVSrwbArTUG3EqGujy6V3CFQXN6gihxwHMmWr4n0yWg/479.mp3" length="5000" type="audio/mpeg"/>
-            <description>Growing up in Mankato, Minnesota, John Biewen says, nobody ever talked about the most important historical event ever to happen there: in 1862, it was the site of the largest mass execution in U.S. history. Thirty-eight Dakota Indians were hanged after a war with white settlers. John went back to Minnesota to figure out what really happened 150 years ago, and why Minnesotans didn’t talk about it much after.</description>
+            <enclosure url="https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/5bc6fe7a-b011-4f83-bcda-0a7140ff115e/audio/128/default.mp3" length="5000" type="audio/mpeg"/>
+            <description>Growing up in Mankato, Minnesota, John Biewen says nobody ever talked about the most important historical event ever to happen there: in 1862, it was the site of the largest mass execution in U.S. history. Thirty-eight Dakota Indians were hanged after a war with white settlers. John went back to Minnesota to figure out what really happened.</description>
             <pubDate>Fri, 23 Nov 2012 18:00:00 -0400</pubDate>
             <guid isPermaLink="false">479: Little War on the Prairie at https://www.thisamericanlife.org</guid>
         </item>
