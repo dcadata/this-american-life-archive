@@ -7,7 +7,7 @@
         <link>https://www.thisamericanlife.org</link>
         <description>Unofficial RSS feed for the "This American Life" podcast. Episodes 1 through current. Updated late Sunday night Eastern / early Monday morning UTC. Visit https://www.thisamericanlife.org for more information about the podcast.
 
-Feed URL: tal.ankar.io. Feed last refreshed 2026-11-30 17:44:21. Known missing episodes: .
+Feed URL: tal.ankar.io. Feed last refreshed 2026-12-07 17:49:17. Known missing episodes: .
         </description>
         <image>
             <url>https://dcadata.github.io/this-american-life-archive/templates/tal_official_image.png</url>
@@ -77,7 +77,7 @@ She revisits that argument, and that choice, in a series of conversations with p
         <item>
             <title>895: Label Maker!</title>
             <link>https://www.thisamericanlife.org/895/label-maker</link>
-            <enclosure url="https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/15103000-90c9-465f-8a0d-0dff5fb2f403/audio/128/default.mp3" length="5000" type="audio/mpeg"/>
+            <enclosure url="https://www.thisamericanlife.org/sites/default/files/audio/upload/archive/895.mp3" length="5000" type="audio/mpeg"/>
             <description>Labels are powerful. They can distill you down to a single word. They can get stuck on you without your permission. And sometimes, when they get taken away, they can upend your entire life. On this episode: labels and the havoc they wreak.</description>
             <pubDate>Fri, 14 Aug 2026 18:00:00 -0400</pubDate>
             <guid isPermaLink="false">895: Label Maker! at https://www.thisamericanlife.org</guid>
@@ -5726,8 +5726,8 @@ Ten years after his arrest, Steve Raucci broke his silence and gave an interview
         <item>
             <title>189: Hitler’s Yacht</title>
             <link>https://www.thisamericanlife.org/189/hitlers-yacht</link>
-            <enclosure url="https://www.thisamericanlife.org/sites/default/files/audio/189/WhJtJIEp2lkONHUiLYLtPYRwsBdBnPOTXBTYNv8byAY/189.mp3" length="5000" type="audio/mpeg"/>
-            <description>Nearly this entire show is devoted to the story of the boat known as "Hitler's Yacht." It's a modern-day fable about what happens when the free market, the media, the World War II buffs, the Neo-Nazis, and the Jews all collide over a huge Nazi tourist trap. The boat arrived in America after World War II, and though there's no evidence that Hitler ever set foot on the decks, the name was attached to the vessel in the 1950s, and it stuck. Reporter Alix Spiegel describes the story of the vessel as "the biography of a collective fantasy."</description>
+            <enclosure url="https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/90a73264-f87f-4924-b878-a0619f04cfad/audio/128/default.mp3" length="5000" type="audio/mpeg"/>
+            <description>After World War II, a boat arrived in America that came to be known as "Hitler's Yacht." There's no real evidence Hitler ever set foot on it, but the name got attached in the 1950s, and it stuck. What followed is a modern-day fable about what happens when the free market, the media, World War II buffs, neo-Nazis, and Holocaust survivors all collide over one enormous Nazi tourist trap.</description>
             <pubDate>Fri, 13 Jul 2001 18:00:00 -0400</pubDate>
             <guid isPermaLink="false">189: Hitler’s Yacht at https://www.thisamericanlife.org</guid>
         </item>
